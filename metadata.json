@@ -1,0 +1,6 @@
+{
+  "name": "Offline Arena",
+  "description": "Play offline battle royale, tactical sniper, street drift racing, and classic arcade games powered by smart AI bots with zero internet required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
